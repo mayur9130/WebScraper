@@ -1,0 +1,20 @@
+2025-08-07 18:21:55,019 [INFO] :rocket: Running Scrapy spider...
+2025-08-07 18:21:58,565 [INFO] :white_check_mark: Scraping complete.
+2025-08-07 18:21:58,565 [INFO] :inbox_tray: Appending JSON to CSV...
+2025-08-07 18:21:58,640 [INFO] :white_check_mark: Append complete.
+2025-08-07 18:21:58,640 [INFO] 
+
+2025-08-08 10:40:32,158 [INFO] :rocket: Running Scrapy spider...
+2025-08-08 10:40:32,252 [WARNING] :warning: Scrapy Errors/Warnings:
+C:\Users\Sarthi\AppData\Local\Programs\Python\Python312\python.exe: No module named scrapy
+2025-08-08 10:40:32,252 [ERROR] :x: Scrapy spider failed with return code 1
+2025-08-08 10:55:34,967 [INFO] :rocket: Running Scrapy spider...
+2025-08-08 10:55:35,071 [WARNING] :warning: Scrapy Errors/Warnings:
+C:\Users\Sarthi\AppData\Local\Programs\Python\Python312\python.exe: No module named scrapy
+2025-08-08 10:55:35,072 [ERROR] :x: Scrapy spider failed with return code 1
+2025-08-08 10:58:25,177 [INFO] :rocket: Running Scrapy spider...
+2025-08-08 10:58:35,140 [INFO] :white_check_mark: Scraping complete.
+2025-08-08 10:58:35,141 [INFO] :inbox_tray: Appending JSON to CSV...
+2025-08-08 10:58:35,354 [INFO] :white_check_mark: Append complete.
+2025-08-08 10:58:35,356 [INFO] 
+
